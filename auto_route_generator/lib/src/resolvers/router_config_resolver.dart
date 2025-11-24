@@ -1,4 +1,4 @@
-import 'package:analyzer/dart/element/element2.dart';
+import 'package:analyzer/dart/element/element.dart';
 import 'package:build/build.dart';
 import 'package:source_gen/source_gen.dart';
 
@@ -13,7 +13,7 @@ class RouterConfigResolver {
   RouterConfig resolve(
     ConstantReader autoRouter,
     AssetId input,
-    ClassElement2 clazz, {
+    ClassElement clazz, {
     bool usesPartBuilder = false,
     int? cacheHash,
   }) {
